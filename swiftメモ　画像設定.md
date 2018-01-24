@@ -16,7 +16,7 @@ class ViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        // 画像インスタンス生成
+        // 画像インスタンス生成（読み込みたいファイル名を記載）
         let imageTmp:UIImage = UIImage(named:"image1")!
         
         // 画像の枠を作成(UIImageView)
