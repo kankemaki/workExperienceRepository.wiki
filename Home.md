@@ -7,3 +7,4 @@
 1. [[Swiftメモ　画像設定]] 
 2. [[Swiftメモ webViewに情報持ち回る]] 
 3. [[Swiftメモ API]]
+4. [[Swiftメモ アプリ内に情報保持]]
