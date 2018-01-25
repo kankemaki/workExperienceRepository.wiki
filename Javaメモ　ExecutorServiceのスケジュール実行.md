@@ -42,10 +42,15 @@ public class Main {
 		final ScheduledFuture<?> handle = exe.scheduleAtFixedRate(new TestRunnable() , 5, 10, TimeUnit.SECONDS);
 
 		// 実行させたスケジュールを1分後に止める
-		exe.schedule(new  Runnable() { public void run(){handle.cancel(true);}}, 60, TimeUnit.SECONDS);
-
-		System.out.println("終了時間:" + System.currentTimeMillis());
-
+		exe.schedule(
+		new  Runnable() {
+			public void run() {
+				handle.cancel(true);
+				System.out.println("終了時間:" + System.currentTimeMillis());
+			}
+		},
+		60,
+		TimeUnit.SECONDS);
 	}
 }
 ```
