@@ -69,3 +69,5 @@ public class Main {
 時間:1516855586604 スレッドID:8
 終了時間:1516855591607
 ```
+scheduleAtFixedRateメソッドは定期間隔である。
+scheduleWithFixedDelayメソッドは、実行が終わってから何秒後に実行させる場合使用する。
