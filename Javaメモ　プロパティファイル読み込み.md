@@ -1,0 +1,1 @@
+* ResourceBundleを使用する
