@@ -82,4 +82,59 @@ null
 
 上記に種類がある。
 
-作成時の文字コード注意点
+mapに格納する場合は下記
+```
+// Mapに格納
+Map<String, String> propMap = new HashMap<>();
+for(Map.Entry<Object, Object> e : properties.entrySet()) {
+	propMap.put(e.getKey().toString(), e.getValue().toString());
+}  
+```
+
+* 作成時の文字コード注意点
+デフォルトの文字コードはISO-8859-1としてエンコードされる。
+この場合日本語は文字化けされる。
+以前は、native2asciiコマンドを利用してASCIIコードの文字のみで表現できるユニコードエスケープ表現に変換していたそう。
+現在は、プロパティ作成時の文字コードを、UTF-8等で作成し、読込時にUTF-8のファイルであるという指定をすれば良い。
+
+実行クラス
+```
+package main;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.io.InputStream;
+import java.util.Properties;
+
+public class Main {
+	public static void main(String[] args) {
+		// プロパティインスタンス作成
+		Properties properties = new Properties();
+		try {
+			// 読み込みたいプロパティファイルの接続オブジェクト作成
+			InputStream inStream = new FileInputStream("C:/workspace_kanke/Sample/src/Sample.properties");
+			InputStreamReader inStreamUtf8= new InputStreamReader(istream, "UTF-8");
+
+			// プロパティ読み込み
+			properties.load(inStreamUtf8);
+
+			// プロパティ取得
+			System.out.println(properties.getProperty("sampleId"));
+			System.out.println(properties.getProperty("sampleName"));
+
+			// 存在するが値がない場合=""
+			System.out.println(properties.getProperty("sampleAge"));
+
+			// 存在しないkeyを指定した場合=null
+			System.out.println(properties.getProperty("nasi"));
+		} catch (FileNotFoundException e) {
+			// TODO 自動生成された catch ブロック
+			e.printStackTrace();
+		} catch (IOException e) {
+			// TODO 自動生成された catch ブロック
+			e.printStackTrace();
+		}
+	}
+}
+```
