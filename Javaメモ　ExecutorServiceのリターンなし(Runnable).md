@@ -37,5 +37,4 @@ public class Main {
 時間:Thu Jan 25 10:50:04 JST 2018 スレッドID:8
 時間:Thu Jan 25 10:50:04 JST 2018 スレッドID:8
 ```
-
 シングルスレッドなので、全て同じスレッドID
