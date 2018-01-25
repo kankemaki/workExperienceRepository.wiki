@@ -80,8 +80,6 @@ baki
 null
 ```
 
-上記に種類がある。
-
 mapに格納する場合は下記
 ```
 // Mapに格納
@@ -90,6 +88,10 @@ for(Map.Entry<Object, Object> e : properties.entrySet()) {
 	propMap.put(e.getKey().toString(), e.getValue().toString());
 }  
 ```
+
+上記2種類。
+基本的にjava.util.Propertiesを使用する
+と思っている文字コード等の問題も含めて。  
 
 * 作成時の文字コード注意点
 デフォルトの文字コードはISO-8859-1としてエンコードされる。
@@ -114,6 +116,8 @@ public class Main {
 		try {
 			// 読み込みたいプロパティファイルの接続オブジェクト作成
 			InputStream inStream = new FileInputStream("C:/workspace_kanke/Sample/src/Sample.properties");
+			
+			// ここで文字コード指定
 			InputStreamReader inStreamUtf8= new InputStreamReader(istream, "UTF-8");
 
 			// プロパティ読み込み
@@ -138,3 +142,6 @@ public class Main {
 	}
 }
 ```
+
+ついでにeclipseでのプロパティファイルの文字コードの指定
+
