@@ -30,6 +30,7 @@ ResourceBundle使用する際の注意点
   2. パス/ファイルのような指定はできない。
 
 * java.util.Propertiesを使用する方法  
+こちらの場合はパス/ファイルの指定ができる。
 実行クラス
 ```
 package main;
