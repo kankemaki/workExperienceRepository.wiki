@@ -34,17 +34,18 @@ public class Main {
 
 	public static void main(String[] args) {
 
-                // スケジュール用のシングルスレッドExecutorインスタンスを作成
 		ScheduledExecutorService   exe = Executors.newSingleThreadScheduledExecutor();
 
-		// 開始時間
-		System.out.println(System.currentTimeMillis());
+		System.out.println("開始時間:" + System.currentTimeMillis());
 
-		// 実行させたいスレッドのスケジュール間隔を設定し、実行(この実行から、5秒後に開始、10間隔で繰り返す)
+		// 実行させたいスレッドのスケジュール間隔を設定し、実行
 		final ScheduledFuture<?> handle = exe.scheduleAtFixedRate(new TestRunnable() , 5, 10, TimeUnit.SECONDS);
 
-		// 実行させた上記スケジュールを60秒後に止める
+		// 実行させたスケジュールを1分後に止める
 		exe.schedule(new  Runnable() { public void run(){handle.cancel(true);}}, 60, TimeUnit.SECONDS);
+
+		System.out.println("終了時間:" + System.currentTimeMillis());
+
 	}
 }
 ```
