@@ -43,6 +43,9 @@ public class Main {
 
 		// 実行させたスケジュールを1分後に止める
 		exe.schedule(
+		// 第一引数で、実行しているスケジュールのキャンセル処理と、終了ログを実施するRunnableのインスタンスを生成
+		// 第二引数で、このスケジュールの実行時間(今回は60指定)
+		// 第三引数で、第二引数の単位指定
 		new  Runnable() {
 			public void run() {
 				handle.cancel(true);
