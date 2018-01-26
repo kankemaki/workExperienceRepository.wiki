@@ -31,4 +31,4 @@ DestinationのCopy items if needed に関しては、追加するフォルダ(�
 下記のように整理完了
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像8.png)
 
-これで開発用のプロジェクト作成
+プロジェクト作成完了
