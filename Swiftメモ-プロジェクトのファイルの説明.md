@@ -23,7 +23,7 @@
   Main.storyboardを開くと、下記のようにView Controller Sceneというものが存在する。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像9.png)
   これは、storyboard内の画面一つに対し、一つ作成され、その画面の作成(設定)情報になる。  
-  サンプルのMain.storyboardには、現在画面一つの定義しかないため、一つのSceneのみ存在している状態。
+  サンプルのMain.storyboardには、現在画面一つの定義しかないため、一つのSceneのみ存在している状態。  
   　
 
 * ViewControllerとは  
