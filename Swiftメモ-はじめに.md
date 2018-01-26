@@ -13,7 +13,7 @@ single view appを選択し、NEXT（single view appだと、デフォルトで�
 プロジェクトが作成される
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像4.png)
 
-この状態だとわかりづらいので、フォルダ分けする。
+2. この状態だとわかりづらいので、フォルダ分けする。
 プロジェクトを右クリックし、下記を選択し、finderを開く
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像6.png)
 
@@ -21,13 +21,14 @@ single view appを選択し、NEXT（single view appだと、デフォルトで�
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像5.png)
 
 そのフォルダをドラックしてxcode上のSampleProject配下にドロップする。
-その際に下記画面が出る。
+その際に下記画面が出る。そのままfinish  
 DestinationのCopy items if needed に関しては、追加するフォルダ(ファイル)をプロジェクトフォルダの中にコピーするかどうかの選択である。今回はすでにそのフォルダに作成しているので関係はない。（チェックしていても問題ないのでデフォルトのままで良い）
+そのほかのgroupのチェック等も一旦デフォルトのままで良い。
+こちらもリンクやコピーする等の設定
 
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像7.png)
+
+下記のように整理完了
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像8.png)
 
-
-2. 同じ階層だとわかりづらいので、フォルダ別に分ける
-
-Finderで同じディレクトリにフォルダを作成、xcode上にドラッグ、ドロップする
+これで開発用のプロジェクト作成
