@@ -19,3 +19,8 @@
 * ViewControllerとは  
 その名の通り、画面をコントロールする。  
 原則、一つの画面に一つのViewControllerを作成し、その中に処理を実装する。
+
+* AppDelegateとは  
+アプリ全体のライフサイクルイベントを処理する。
+例えば、アプリ起動時に呼ばれるメソッドとしては下記がある。
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
