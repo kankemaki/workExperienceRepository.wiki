@@ -29,7 +29,7 @@ StoryBoardでScene(画面)作成は完了したので、それに紐づくViewCo
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像12.png)
 SampleView1とScene(画面)を紐付け、またこの画面起動時にLabelに文字を設定するようにさせる。
 紐付け
-
+```
 //
 //  SampleView1.swift
 //  SampleProject
@@ -37,20 +37,15 @@ SampleView1とScene(画面)を紐付け、またこの画面起動時にLabelに
 //  Created by eB-B-N0023 on 2018/01/26.
 //  Copyright © 2018年 eB-B-N0023. All rights reserved.
 //
-
 import UIKit
-
 class SampleView1: UIViewController {
-    
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view, typically from a nib.
     }
-    
     override func didReceiveMemoryWarning() {
         super.didReceiveMemoryWarning()
         // Dispose of any resources that can be recreated.
-    }
-    
-    
+    } 
 }
+```
