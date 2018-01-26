@@ -13,7 +13,10 @@ StoryBoardを新しく作成し、シンプルな画面遷移を実装させる�
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像6.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像7.png)
 これで画面の作成が完了。  
-このままだと、この画面の識別名が未設定なので設定する。(コードから条件によってこの画面に飛ばす処理等々が必要になった時に識別名の設定が必要。特に不要であれば設定しなくても良い)
+このままだと、この画面の識別名が未設定なので設定する。(コードから条件によってこの画面に飛ばす処理等々が必要になった時に識別名の設定が必要。特に不要であれば設定しなくても良い。キャプチャでは設定している。名前はsampleView1とする。キャプチャだと頭文字が大文字だが小文字とすること)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像8.png)
 また、下記のチェックがデフォルト未チェックなので、かならずstoryBoard内で初めに遷移させたい画面にはチェックを入れること。一つもチェックが入らないと、シミュレーターで真っ黒い画面になる。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像9.png)
+StoryBoardでScene(画面)作成は完了したので、それに紐づくViewControllerを作成する。  
+作成の仕方は、上記StoryBoardと同じで、作成先をViewController内にして、ファイルの種類をswiftにするだけで良い。  
+ファイル名をわかりやすいようにSampleView1とする。(Scene(画面)の識別名と同じ名前にしているが、完全一致だと、コード上でアクセスしたいときに弊害が出る？なので小文字と大文字に変更してみているが正しいのかは不明。参考にしたコードがそうなっていた)
