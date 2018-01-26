@@ -19,7 +19,7 @@
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像10.png)
 
 
-  * Sceneとは
+  * Sceneとは　　
   Main.storyboardを開くと、下記のようにView Controller Sceneというものが存在する。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像9.png)
   これは、storyboard内の画面一つに対し、一つ作成され、その画面の作成(設定)情報
