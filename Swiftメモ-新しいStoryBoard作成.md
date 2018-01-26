@@ -69,3 +69,45 @@ Scene(画面)のLabelオブジェクトをSampleView1で扱えるようにする
 
 コードにlabelの接続コードが設定されていることがわかる
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像18.png)
+
+起動時にlabelに文字列を設定するように、SampleView1を開き、下記変更する
+```
+//
+//  SampleView1.swift
+//  SampleProject
+//
+//  Created by eB-B-N0023 on 2018/01/26.
+//  Copyright © 2018年 eB-B-N0023. All rights reserved.
+//
+// UIKitに変更
+import UIKit
+
+// UIViewControllerを継承したSampleView1クラスを作成する
+class SampleView1: UIViewController {
+    @IBOutlet weak var labelObject: UILabel!
+    // 起動時(インスタンス生成時)に呼ばれるメソッド
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // 書き換える
+        labelObject.text = "Wryyyyyyyyyyy"
+    }
+    // メモリリーク時に呼び出されるメソッド
+    override func didReceiveMemoryWarning() {
+        super.didReceiveMemoryWarning()
+    } 
+}
+```
+
+これで完成。
+シミュレーターで確認する。
+Main.storyboardが最初の遷移先に指定されている場合は、下記を一時的に今回のstoryBoardCreate.storyboardに変更して確認する。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像19.png)
+左上の再生ボタンを押下するとシミュレーターが立ち上がり下記画面が出力される。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像20.png)
+
+以上！
+注意点として、label等をソースコードにドロップして、接続をコードに作成した際に、消す場合には必ず、ソースコードから消すだけでなく、StoryBoardからの接続も消すこと！でないと実行時にエラーとなるので注意！  
+コメントアウトして削除する。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像21.png)
+StoryBoardで見ると、接続部分に！マークが出ているのがわかる。ちゃんとこちらもバツボタンで削除すること。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像22.png)
