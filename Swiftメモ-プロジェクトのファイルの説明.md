@@ -19,11 +19,11 @@
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像10.png)
 
 
-  * Sceneとは　　
+  * Sceneとは  
   Main.storyboardを開くと、下記のようにView Controller Sceneというものが存在する。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像9.png)
-  これは、storyboard内の画面一つに対し、一つ作成され、その画面の作成(設定)情報
-  サンプルはMain.storyboardには、現在画面一つのため一つのSceneのみ存在している状態。
+  これは、storyboard内の画面一つに対し、一つ作成され、その画面の作成(設定)情報になる。  
+  サンプルのMain.storyboardには、現在画面一つの定義しかないため、一つのSceneのみ存在している状態。
   　
 
 * ViewControllerとは  
@@ -38,11 +38,11 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 ```
 
 以上が、簡単な説明。  
-では、一つの画面に、一つのViewControllerが原則とあるが、その紐付けはどこで、しているかというと、  
-Sence(画面)を選択した状態で、右のインスペクタエリアを選択し、Custom ClassのClassに紐づけたいViewControllerを設定する。  
+では、一つのSence(画面)に、一つのViewControllerが原則とあるが、その紐付けを設定は、    
+Sence(画面)を選択した状態で、画面右側のインスペクタエリアを選択し、Custom ClassのClassに紐づけたいViewControllerを設定する。  
 これで紐づけは完了  
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像11.png)
 
-ついでに、StoryBoradの初期画面はどの画面になるかの設定は下記  
+ついでに、StoryBoradの初期画面はどのSence(画面)になるかの設定は下記  
 Is initial View Controllerにチェックをつければ、その画面がそのストーリーボード内の初期遷移画面となる。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像12.png)
