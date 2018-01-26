@@ -60,6 +60,6 @@ Scene(画面)のLabelオブジェクトをSampleView1で扱えるようにする
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像14.png)
 見辛いので右の上にあるボタンで、ユーティリティエリアを非表示にする  
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像15.png)
-二画面でそれぞれの画面を開く、optionボタンを押下しながら、Labelをドラッグしソース上にドロップさせる。  
+二画面でそれぞれの画面を開く、optionボタンを押下しながら、LabelをドラッグしSampleView1上にドロップさせる。  
 
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像16.png)
