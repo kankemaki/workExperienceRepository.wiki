@@ -27,8 +27,7 @@ StoryBoardでScene(画面)作成は完了したので、それに紐づくViewCo
 作成の仕方は、上記StoryBoardと同じで、作成先をViewController内にして、ファイルの種類をswiftにするだけで良い。  
 ファイル名をわかりやすいようにSampleView1とする。(Scene(画面)の識別名と同じ名前にしているが、完全一致だと、コード上でアクセスしたいときに弊害が出る？なので小文字と大文字に変更してみているが正しいのかは不明。参考にしたコードがそうなっていた)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像12.png)
-SampleView1とScene(画面)を紐付け、またこの画面起動時にLabelに文字を設定するようにさせる。
-紐付け
+SampleView1を開き、下記変更する
 ```
 //
 //  SampleView1.swift
@@ -37,15 +36,18 @@ SampleView1とScene(画面)を紐付け、またこの画面起動時にLabelに
 //  Created by eB-B-N0023 on 2018/01/26.
 //  Copyright © 2018年 eB-B-N0023. All rights reserved.
 //
+// UIKitに変更
 import UIKit
+
+// UIViewControllerを継承したSampleView1クラスを作成する
 class SampleView1: UIViewController {
+    // 起動時(インスタンス生成時)に呼ばれるメソッド
     override func viewDidLoad() {
         super.viewDidLoad()
-        // Do any additional setup after loading the view, typically from a nib.
     }
+    // メモリリーク時に呼び出されるメソッド
     override func didReceiveMemoryWarning() {
         super.didReceiveMemoryWarning()
-        // Dispose of any resources that can be recreated.
     } 
 }
 ```
