@@ -36,3 +36,13 @@
 ```
 func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {ここにアプリ起動時にさせたい処理を記載}
 ```
+
+以上が、簡単な説明。  
+では、一つの画面に、一つのViewControllerが原則とあるが、その紐付けはどこで、しているかというと、  
+Sence(画面)を選択した状態で、右のインスペクタエリアを選択し、Custom ClassのClassに紐づけたいViewControllerを設定する。  
+これで紐づけは完了  
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像11.png)
+
+ついでに、StoryBoradの初期画面はどの画面になるかの設定は下記  
+Is initial View Controllerにチェックをつければ、その画面がそのストーリーボード内の初期遷移画面となる。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像12.png)
