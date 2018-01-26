@@ -59,3 +59,4 @@ Scene(画面)のLabelオブジェクトをSampleView1で扱えるようにする
 まず、Scene(画面)とSampleView1を画面上に二つ表示させる。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像14.png)
 見辛いので右の上にあるボタンで、ユーティリティエリアを非表示にする。  
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像15.png)
