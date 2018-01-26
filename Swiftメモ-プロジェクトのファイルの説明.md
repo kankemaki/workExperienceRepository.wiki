@@ -8,12 +8,14 @@
 ※StoryBoradを使わずにコードで、画面遷移させたり、画面のオブジェクト作成して追加等もできる。　　
 
   * LaunchScreen.storyboardとは  
-  アプリ起動時に、アプリの起動が完了するまでに表示させる待ち画面の役割のはず。（デフォルト設定、変更可能）
+  アプリ起動時に、アプリの起動が完了するまでに表示させる待ち画面のストーリーボードの役割のはず。（デフォルト設定、変更可能）
 
   * Main.storyboardとは  
   アプリ起動時に初めに呼ばれるストーリーボード(デフォルト設定、変更可能)
   
-  上記、待ち画面や、最初のストーリーボードの設定は下記で変更できると思われる。
+  上記、待ち画面や、最初のストーリーボードの設定は下記で変更できると思われる。  
+  Main Interfaceに初期遷移ストーリーボードの指定  
+  Launch Screen Fileに待ち画面のストーリーボードの指定
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像10.png)
 
 
