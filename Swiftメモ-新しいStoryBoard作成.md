@@ -13,6 +13,12 @@ StoryBoardを新しく作成し、シンプルな画面遷移を実装させる�
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像6.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像7.png)
 これで画面の作成が完了。  
+このままだと、何も表示しない画面となるので、Labelも配置する。  
+要領は、ViewControllerと同じで選択するものをLabelに変えるだけ。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像10.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像11.png)
+
+
 このままだと、この画面の識別名が未設定なので設定する。(コードから条件によってこの画面に飛ばす処理等々が必要になった時に識別名の設定が必要。特に不要であれば設定しなくても良い。キャプチャでは設定している。名前はsampleView1とする。キャプチャだと頭文字が大文字だが小文字とすること)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像8.png)
 また、下記のチェックがデフォルト未チェックなので、かならずstoryBoard内で初めに遷移させたい画面にはチェックを入れること。一つもチェックが入らないと、シミュレーターで真っ黒い画面になる。
