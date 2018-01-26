@@ -26,3 +26,31 @@ StoryBoardを新しく作成し、シンプルな画面遷移を実装させる�
 StoryBoardでScene(画面)作成は完了したので、それに紐づくViewControllerを作成する。  
 作成の仕方は、上記StoryBoardと同じで、作成先をViewController内にして、ファイルの種類をswiftにするだけで良い。  
 ファイル名をわかりやすいようにSampleView1とする。(Scene(画面)の識別名と同じ名前にしているが、完全一致だと、コード上でアクセスしたいときに弊害が出る？なので小文字と大文字に変更してみているが正しいのかは不明。参考にしたコードがそうなっていた)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像12.png)
+SampleView1とScene(画面)を紐付け、またこの画面起動時にLabelに文字を設定するようにさせる。
+紐付け
+
+//
+//  SampleView1.swift
+//  SampleProject
+//
+//  Created by eB-B-N0023 on 2018/01/26.
+//  Copyright © 2018年 eB-B-N0023. All rights reserved.
+//
+
+import UIKit
+
+class SampleView1: UIViewController {
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Do any additional setup after loading the view, typically from a nib.
+    }
+    
+    override func didReceiveMemoryWarning() {
+        super.didReceiveMemoryWarning()
+        // Dispose of any resources that can be recreated.
+    }
+    
+    
+}
