@@ -66,3 +66,6 @@ Scene(画面)のLabelオブジェクトをSampleView1で扱えるようにする
 
 ドロップさせると下記のように出るので、適当に名前をつける
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像17.png)
+
+コードにlabelの接続コードが設定されていることがわかる
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像18.png)
