@@ -38,8 +38,8 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 ```
 
 以上が、簡単な説明。  
-では、一つのSence(画面)に、一つのViewControllerが原則とあるが、その紐付けを設定は、    
-Sence(画面)を選択した状態で、画面右側のインスペクタエリアを選択し、Custom ClassのClassに紐づけたいViewControllerを設定する。  
+では、一つのSence(画面)に、一つのViewControllerが原則とあるが、その紐付けをどこで行うかというと、 
+Story Boradの対象のSence(画面)を選択した状態で、画面右側のインスペクタエリアを選択し、Custom ClassのClassに紐づけたいViewControllerを設定する。  
 これで紐づけは完了  
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像11.png)
 
