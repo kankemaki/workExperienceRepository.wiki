@@ -12,4 +12,5 @@ StoryBoardを新しく作成し、シンプルな画面遷移を実装させる�
 右側のユーティリティエリアの、objectライブラリを開き、View Controllerを選択し、真ん中にドラッグアンドドロップする。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像6.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像7.png)
-
+これで画面の作成が完了。  
+このままだと、この画面の識別名が未設定なので設定する。(コードから条件によってこの画面に飛ばす処理等々が必要になった時に識別名の設定が必要。特に不要であれば設定しなくても良い)
