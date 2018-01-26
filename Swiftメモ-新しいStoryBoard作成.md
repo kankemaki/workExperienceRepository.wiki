@@ -53,3 +53,8 @@ class SampleView1: UIViewController {
 ```
 Scene(画面)に、ViewControllerを紐づける
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像13.png)
+
+ラベルの文字を書き換えるため、  
+Scene(画面)のLabelオブジェクトをSampleView1で扱えるようにする。  
+まず、Scene(画面)とSampleView1を画面上に二つ表示させる。
+
