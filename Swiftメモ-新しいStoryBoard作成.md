@@ -63,3 +63,6 @@ Scene(画面)のLabelオブジェクトをSampleView1で扱えるようにする
 二画面でそれぞれの画面を開く、optionボタンを押下しながら、LabelをドラッグしSampleView1上にドロップさせる。  
 
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像16.png)
+
+ドロップさせると下記のように出るので、適当に名前をつける
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/新しいStoryBoard作成画像17.png)
