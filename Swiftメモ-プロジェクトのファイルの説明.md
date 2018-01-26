@@ -4,11 +4,11 @@
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/はじめに画像8.png)
 
 * StoryBoradとは  
-画面のレイアウトや画面遷移をGUIベースで作成（設定）できる。
+画面のレイアウトや画面遷移をGUIベースで作成（設定）できる。  
 ※自分でコードで、画面遷移させたり、画面のオブジェクト作成して追加等もできる。
   LaunchScreen.storyboardとは
   アプリ起動時に、アプリ起動処理等々の処理が終了するまでの待ち画面の役割。（要はアプリタッチして処理が終わるまで何も表示されないとユーザーが分かりづらいので、こちらで用意した待ち画面を表示するだけ）
 
 * ViewControllerとは  
-その名の通り、画面をコントロールする。
+その名の通り、画面をコントロールする。  
 原則、一つの画面に一つのViewControllerを作成し、その中に処理を実装する。
