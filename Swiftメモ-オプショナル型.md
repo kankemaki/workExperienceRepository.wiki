@@ -65,3 +65,48 @@ if let test = hatena {
 ```
 アンラップ失敗
 ```
+また、逆に失敗した時だけ、処理をさせたい場合やこのif文スコープ外でも使用したい場合等の際は、  
+guard文を使用する。  
+※returnはprintで通過しているしていないをわかりやすくするために追加
+```
+var hatena: String?
+hatena = "はてなです"
+guard let test = hatena else {
+    // nilでアンラップできなかった場合
+    print("アンラップ失敗");
+    return
+}
+print("アンラップ成功:" + test);
+return
+```
+成功した場合、失敗した場合は下記結果となる。  
+hatena = "はてなです"を削除して,nilの場合
+```
+アンラップ失敗
+```
+hatena = "はてなです"を残しておき,値がnilではない場合
+```
+アンラップ成功:はてなです
+```
+* オプショナルチェイニング方法
+状況として、○○クラス.プロパティの場合に○○クラスがnilの可能性がある場合に  
+○○クラスの後ろに？をつける。これにより、○◯クラスがnilの場合には、それ以降の呼び出しは行わずnilを返し、  
+nilでは無い場合には、プロパティを返却する。
+```
+// アニマルクラスが存在すると仮定
+var animal: Animal?
+
+// animalクラスはnilのため、nilが返却される
+animal?.name
+animal?.tall
+
+
+// アニマルクラスが存在すると仮定
+var animal: Animal = new Animal(name: "ねこまる", tall: 10)
+
+// animalクラスはnilではないため、値が返却される。ただし戻りはオプショナル型となる。
+animal?.name
+animal?.tall
+
+```
+
