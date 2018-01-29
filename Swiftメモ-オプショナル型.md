@@ -104,7 +104,7 @@ animal?.tall
 // アニマルクラスが存在すると仮定
 var animal: Animal = new Animal(name: "ねこまる", tall: 10)
 
-// animalクラスはnilではないため、値が返却される。ただし戻りはオプショナル型となる。
+// animalクラスはnilではないため、値が返却される。ただし戻りはオプショナル型となる。（nilで戻る可能性がある時点でオプショナル型となる）
 animal?.name
 animal?.tall
 
