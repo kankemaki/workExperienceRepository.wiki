@@ -1,29 +1,29 @@
-        let alert:UIAlertController = UIAlertController(title:"alert",
-                                                        message: "alertView",
-                                                        preferredStyle: UIAlertControllerStyle.alert)
+```
+let alert:UIAlertController = UIAlertController(title:"最終店員確認",
+                                                message: "クーポンを本当に本当に本当に使用していいならOKをだめならキャンセルをおしてくださいな",
+                                                preferredStyle: UIAlertControllerStyle.alert)
         
+//Cancel 一つだけしか指定できない
+let cancelAction:UIAlertAction = UIAlertAction(title: "Cancel",
+                                               style: UIAlertActionStyle.cancel,
+        　　　　　　　　　　　　　　　　　　　　　　　 handler:{
+                                                   (action:UIAlertAction!) -> Void in
+                                                    print("Cancel")
+                                               })
 
-        //Cancel 一つだけしか指定できない
-        let cancelAction:UIAlertAction = UIAlertAction(title: "Cancel",
-                                                       style: UIAlertActionStyle.cancel,
-        handler:{
-        (action:UIAlertAction!) -> Void in
-        print("Cancel")
-        })
+//Destructive 複数指定可
+let destructiveAction:UIAlertAction = UIAlertAction(title: "OK",
+                                                    style: UIAlertActionStyle.destructive,
+                                                    handler:{
+                                                        (action:UIAlertAction!) -> Void in
+                                                        print("Destructive")
+                                                    })
         
-        //Destructive 複数指定可
-        let destructiveAction:UIAlertAction = UIAlertAction(title: "OK",
-                                                            style: UIAlertActionStyle.destructive,
-                                                            handler:{
-                                                                (action:UIAlertAction!) -> Void in
-                                                                print("Destructive")
-        })
-        
-        //AlertもActionSheetも同じ
-        alert.addAction(destructiveAction)
-        alert.addAction(cancelAction)
+//Alertにカスタムしたアクションを追加
+alert.addAction(destructiveAction)
+alert.addAction(cancelAction)
 
         
         
-        //表示。UIAlertControllerはUIViewControllerを継承している。
-        present(alert, animated: true, completion: nil)
+// アラート画面を表示させる
+present(alert, animated: true, completion: nil)
