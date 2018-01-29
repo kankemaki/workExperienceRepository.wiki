@@ -21,6 +21,15 @@ let destructiveAction:UIAlertAction =
         (action:UIAlertAction!) -> Void in
         print("Destructive")
     })
+
+//Default 複数指定可
+let defaultAction:UIAlertAction = 
+    UIAlertAction(title: "Default",
+    style: UIAlertActionStyle.Default,
+    handler:{
+        (action:UIAlertAction!) -> Void in
+        println("Default")
+})
         
 //Alertにカスタムしたアクションを追加
 alert.addAction(destructiveAction)
