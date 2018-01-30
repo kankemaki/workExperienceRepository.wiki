@@ -21,5 +21,5 @@ Cellから遷移するように、Cellを選択し、Controlボタンを押し�
 ナビゲーションアイテムをドラッグして、タイトルの部分にドロップして詳細という名前を設定
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像9.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像10.png)
-
+一覧のViewControllerを作成する。
 ```
