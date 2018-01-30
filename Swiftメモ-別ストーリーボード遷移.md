@@ -1,0 +1,5 @@
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/別ストーリーボード遷移画像1.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/別ストーリーボード遷移画像2.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/別ストーリーボード遷移画像3.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/別ストーリーボード遷移画像4.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/別ストーリーボード遷移画像5.png)
