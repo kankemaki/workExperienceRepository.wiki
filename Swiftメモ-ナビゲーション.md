@@ -120,4 +120,9 @@ class ViewController: UIViewController {
 }
 ```
 
-あとはsceneと作成したViewControllerを結ぶだけ。
+あとはsceneと作成したViewControllerを結ぶだけ。  
+結果問題なし
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像13.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像14.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像15.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像16.png)
