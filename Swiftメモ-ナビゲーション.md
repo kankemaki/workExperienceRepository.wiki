@@ -22,6 +22,4 @@ Cellから遷移するように、Cellを選択し、Controlボタンを押し�
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像9.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像10.png)
 
-
-
 ```
