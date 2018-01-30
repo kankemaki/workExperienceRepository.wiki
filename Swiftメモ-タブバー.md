@@ -15,3 +15,8 @@ Firstのtabを選択し、Titleを変更後にし、imageを先ほど追加し�
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像9.png)
 シミュレーターで動かすと変更されていることがわかる。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像10.png)
+今度は、tabにバッチをつけたい場合  
+まず、tab bar全体の動作を追加したい場合は、下記のTab Bar Controllerに紐づくViewControllerを作成する。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像11.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像11.png)
+
