@@ -73,3 +73,8 @@ First画面やSecond画面の後にViewを追加した場合について、通�
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像18.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像19.png)
 結果、当然戻るボタンもないし、Tab Bar もない。  
+Tab Bar単位で遷移処理をさせる場合は、単純にTab Bar ControllerとFirst画面(Secondでもならそこにも)の間にNavigation Controllerを挿入すれば良い。  
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像20.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像21.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像22.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像23.png)
