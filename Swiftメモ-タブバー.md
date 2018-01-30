@@ -5,4 +5,13 @@
 シミュレータを動かすと、この時点ですでに動く状態ににはなっている。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像4.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像5.png)
-tabの画像を変更する場合。
+ここから色々手を加えて行く。  
+tabの画像を変更する。  
+変更したい、tabの画像を格納する。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像6.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像7.png)
+今回は、一番左のtabの画像と表示文字を変更。  
+Firstのtabを選択し、Titleを変更後にし、imageを先ほど追加した画像に設定。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像9.png)
+シミュレーターで動かすと変更されていることがわかる。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像10.png)
