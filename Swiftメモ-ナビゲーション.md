@@ -24,5 +24,5 @@ Cellから遷移するように、Cellを選択し、Controlボタンを押し�
 一覧のViewControllerを作成する。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像11.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像12.png)
-
+作成したファイルの中身を以下に。
 ```
