@@ -1,9 +1,16 @@
 シングルでプロジェクトを作成している。
 構成については[swiftメモ　プロジェクト作成](https://github.com/kankemaki/workExperienceRepository/wiki/Swiftメモ-プロジェクト作成)と同じ。  
-
+今回は一覧から選択し、遷移するサンプルで実装。  
+ナビゲーションコントローラーをドラッグ＆ドロップする。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像1.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像2.png)
+Storyboard内の初期画面遷移の設定をナビゲーションコントローラーに行う。  
+Is initial View Controllerwをチェックする。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像3.png)
+一覧に表示する項目単位の設定を行う。  
+Styleをsubtitleに変更(2項目表示になる)  
+StyleをIdentifierにCellと命名(コード上で設定時に使用するため)  
+AccessoryにDisclosure Indicatorを設定(cellに矢印的なマークがつき押下するとわかるように)  
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像4.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像5.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像6.png)
