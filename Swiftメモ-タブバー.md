@@ -18,5 +18,9 @@ Firstのtabを選択し、Titleを変更後にし、imageを先ほど追加し�
 今度は、tabにバッチをつけたい場合  
 まず、tab bar全体の動作を追加したい場合は、下記のTab Bar Controllerに紐づくViewControllerを作成する。
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像11.png)
-![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像11.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像12.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像13.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像14.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像15.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像16.png)
 
