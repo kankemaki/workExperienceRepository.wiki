@@ -119,3 +119,5 @@ class ViewController: UIViewController {
     }
 }
 ```
+
+あとはsceneと作成したViewControllerを結ぶだけ。
