@@ -1,7 +1,7 @@
 ```
 let alert:UIAlertController = 
-    UIAlertController(title:"最終店員確認",
-    message: "クーポンを本当に本当に本当に使用していいならOKをだめならキャンセルをおしてくださいな",
+    UIAlertController(title:"確認",
+    message: "よいのであれば",
     preferredStyle: UIAlertControllerStyle.alert)
 
 //Cancel 一つだけしか指定できない
@@ -13,7 +13,7 @@ let cancelAction:UIAlertAction =
         print("Cancel")
     })
 
-//Destructive 複数指定可
+//Destructive 複数指定可（これ指定すると赤文字になる）
 let destructiveAction:UIAlertAction = 
     UIAlertAction(title: "OK",
     style: UIAlertActionStyle.destructive,
@@ -39,3 +39,4 @@ alert.addAction(cancelAction)
         
 // アラート画面を表示させる
 present(alert, animated: true, completion: nil)
+```
