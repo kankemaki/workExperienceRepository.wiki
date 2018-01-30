@@ -1,3 +1,5 @@
+アラート画面をカスタムする場合。
+アクションタイプにはcancel、destructive、Defaultがある。
 ```
 let alert:UIAlertController = 
     UIAlertController(title:"確認",
