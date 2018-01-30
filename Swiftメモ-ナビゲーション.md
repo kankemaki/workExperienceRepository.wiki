@@ -12,6 +12,7 @@ Styleをsubtitleに変更(2項目表示になる)
 StyleをIdentifierにCellと命名(コード上で設定時に使用するため)  
 AccessoryにDisclosure Indicatorを設定(cellに矢印的なマークがつき押下するとわかるように)  
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像4.png)
+Cellから遷移するように、Cellを選択し、Controlボタンを押しながらドラッグして結ぶ
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像5.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像6.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像7.png)
