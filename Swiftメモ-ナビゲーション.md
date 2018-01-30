@@ -18,6 +18,7 @@ Cellから遷移するように、Cellを選択し、Controlボタンを押し�
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像7.png)
 一覧から遷移後の最後の画面や一覧画面にタイトルをつけておく
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像8.png)
+ナビゲーションアイテムをドラッグして、タイトルの部分にドロップして詳細という名前を設定
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像9.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/ナビゲーション画像10.png)
 
