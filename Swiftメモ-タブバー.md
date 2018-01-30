@@ -73,4 +73,3 @@ First画面やSecond画面の後にViewを追加した場合について、通�
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像18.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像19.png)
 結果、当然戻るボタンもないし、Tab Bar もない。  
-Tab Barから動きを管理したい場合は、
