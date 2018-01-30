@@ -66,4 +66,11 @@ Tab Bar Controllerに紐づける
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像15.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像16.png)
 
-First画面の後にViewを追加した場合について
+First画面やSecond画面の後にViewを追加した場合について、通常通り画面を追加してみる。  
+単純に、Third画面を追加し、First画面にボタンを追加し、押下するとThird画面に遷移するようにしてみる。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像17.png)
+シミュレータを動かして確認。
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像18.png)
+![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像19.png)
+結果、当然戻るボタンもないし、Tab Bar もない。  
+Tab Barから動きを管理したい場合は、
