@@ -21,8 +21,46 @@ Firstのtabを選択し、Titleを変更後にし、imageを先ほど追加し�
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像12.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像13.png)
 作成したファイルの中身を下記に変更。
+```
+//
+//  TabBarViewController.swift
+//  SampleProject
+//
+//  Created by eB-B-N0023 on 2018/01/30.
+//  Copyright © 2018年 eB-B-N0023. All rights reserved.
+//
 
+import UIKit
+
+class TabBarViewController: UITabBarController {
+
+    override func viewDidLoad() {
+        // 起動時(インスタンス生成時)
+        super.viewDidLoad()
+
+        // Tab Barの二番目(Second)を取得
+        let tab = tabBar.items?[1]
+        
+        // 二番目(Second)にnewというバッチを付与
+        tab?.badgeValue = "new"
+    }
+
+    override func didReceiveMemoryWarning() {
+        super.didReceiveMemoryWarning()
+        // Dispose of any resources that can be recreated.
+    }
+    
+    override func tabBar(_ tabBar: UITabBar, didSelect item: UITabBarItem) {
+        // tabが切り替わるたびに呼ばれるメソッド
+        
+        // 二番目(Second)のTab Barの場合
+        if item.title == "Second" {
+            // バッチを削除
+            item.badgeValue = nil
+        }
+    }
+}
+```
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像14.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像15.png)
 ![](https://github.com/kankemaki/workExperienceRepository/blob/master/swift/images/imageAdd/タブバー画像16.png)
-
