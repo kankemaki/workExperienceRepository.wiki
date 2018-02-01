@@ -23,7 +23,8 @@
 1. [[Githubメモ　wikiで画像を使用する]] 
 
 ## Spring個人メモ
-1. [[Springメモ　]] 
+1. [[Springメモ　プロジェクト作成]] 
+2. [[Springメモ　DI]] 
 
 ## Java個人メモ
 1. [[Javaメモ　ExecutorServiceのリターンなし(Runnable)]] 
