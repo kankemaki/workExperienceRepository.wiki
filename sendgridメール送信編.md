@@ -17,7 +17,8 @@ mail.setFrom(from);
 mail.setSubject("お試し送信します！");
 
 // メールの形式を設定する。(今回はただのテキスト形式で送信するためプレーンテキストにする。html形式等にしたい場合はそれを指定する)
-Content content = new Content("text/plain", "メールの本文ですぜい");
+// 本文にある-index-はこのあと説明するので一旦気にしなくてよい
+Content content = new Content("text/plain", "メールの本文ですぜい -index-");
 
 // メールオブジェクトにコンテントを設定する。
 mail.addContent(content);
@@ -29,8 +30,49 @@ for(int i = 0; i < 10; i++) {
 
     // 送信先個別に設定するemailオブジェクト作成
     Email email = new Email();
-    email.setEmail(mailAddress);
+
+    // eメールオブジェクトにアドレスを設定
+    email.setEmail("kankeTO" + i + "@soft.com");
+
+    // 宛先単位のオブジェクトの宛先に設定
     personalization.addTo(email);
 
+    // 送信先一通単位での、ユニークキーを作成し、リクエストに設定(これは宛先単位で情報を識別したいときに好きな名前で設定できる)
+    String id = "識別ID:";
+    String uniqueId = id + "_" + i;
 
+    // addCustomArgでユニークキーを追加していく、第一引数でユニークキーの名前、第二引数で値
+    personalization.addCustomArg("uniqueId", uniqueId);
+
+    // もう一個ユニークキーを追加
+    String test = "ユニークテスト:"
+    String uniqueId2 = test + "_" + i;
+    personalization.addCustomArg("uniqueId2 ", uniqueId2);
+
+    // 宛先単位で本文に今ループしているインデックス番号入れたりしたい場合ループ前に本文設定した際に-index-という文字を記載したが
+    // そこを置換して、宛先単位で可変にする。addSubstitutionで置換対象の設定を追加していく、
+    // この設定がないと置換されないので当然-index-がそのまま出力される。
+    personalization.addSubstitution("-index-", i);
+    
+    // 宛先単位の情報を追加していく
+    mail.addPersonalization(personalization);
+
+    // でsendgridでは、最大で1000件単位で一度送信しなくてはならない制限があるため条件いれてその場合は送信する
+    // 今回は10件ループにしているので、5件単位で、一度送信するようにする
+    // iは0からなので4なら5件なので割って余りがなければ送信タイミング、または最後の宛先なら送信タイミング
+    if ( (i % 4 == 0) || 
+                (mailUserIndex == mailUserListSize)) {
+        // 送信用のインスタンス生成(引数にはappkeyを設定。sendgridを無料登録してダッシュボードにappkey作成があるので作ってできた値を指定)
+        SendGrid sg = new SendGrid("appId");
+        Request request = new Request();
+        request.setMethod(Method.POST);
+        request.setEndpoint("mail/send");
+        request.setBody(mail.build());
+        Response response;
+　　　　 // 実行
+        response = sg.api(request);
+
+    }
+
+}
 ```
