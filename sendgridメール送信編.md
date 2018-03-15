@@ -72,7 +72,8 @@ for(int i = 0; i < 10; i++) {
 　　　　 // 実行
         response = sg.api(request);
 
+        // 送信要求済みの情報を削除
+        mail.getPersonalization().clear();
     }
-
 }
 ```
