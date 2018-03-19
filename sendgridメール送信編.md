@@ -1,7 +1,7 @@
 導入でjavaでsendgridを使用できるようにしたので、実際にjavaコードで送信してみる。  
 ※送信する際には、必ず、sendgridでAppkeyを作成し、それを送信時に設定する必要がある。  
 なので、必ず、会員登録(無料で動作検証等は問題なし)でsendgrid登録し、APPkeyを作成すること。  
-その手順は別ページに載せる。  
+[APP_KEY作成](https://sendgrid.kke.co.jp/docs/User_Manual_JP/Settings/api_keys.html) 
 
 
 ```
