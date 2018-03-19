@@ -95,3 +95,4 @@ public class CrisisDistributionMailUpdateLogic {
 ```
 
 ざっくり
+delivered、dropped、bounce以外も欲しいなら、sendGridでのPOST情報みてプロパティ増やしたりする。
