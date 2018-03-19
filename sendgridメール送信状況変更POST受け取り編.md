@@ -100,4 +100,5 @@ public class CrisisDistributionMailUpdateLogic {
 ```
 
 ざっくり
-delivered、dropped、bounce以外も欲しいなら、sendGridでのPOST情報みてプロパティ増やしたりする。
+delivered、dropped、bounce以外も欲しいなら、sendGridでのPOST情報みてプロパティ増やしたりする。  
+[sendGridからの更新POST情報](https://sendgrid.kke.co.jp/docs/API_Reference/Webhooks/event.html)
