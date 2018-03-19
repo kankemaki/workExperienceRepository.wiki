@@ -1,13 +1,16 @@
 導入でjavaでsendgridを使用できるようにしたので、実際にjavaコードで送信してみる。
 ※送信する際には、必ず、sendgridでAppkeyを作成し、それを送信時に設定する必要がある。
-なので、必ず、無料でsendgrid登録し、APPkeyを作成すること。
+なので、必ず、会員登録(無料で動作検証等は問題なし)でsendgrid登録し、APPkeyを作成すること。
 その手順は別ページに載せる。
 
+
 ```
+public class SendgridCreate {
+
 // まずメールオブジェクトを作成しそのオブジェクトに情報を設定していく。
 Mail mail = new Mail();
 
-// 送信元の情報を作成する
+// 送信元の情報を作成する（送信元のアドレス設定）
 Email from = new Email("kankeFrom@soft.com");
 
 // メールオブジェクトのフォームに送信元のフォームを設定する
@@ -23,15 +26,15 @@ Content content = new Content("text/plain", "メールの本文ですぜい -ind
 // メールオブジェクトにコンテントを設定する。
 mail.addContent(content);
 
-//送信先が10件あるとする
-for(int i = 0; i < 10; i++) {
+//送信先が10件あるとする(要素だと0からだが、今回は1からとしている。なので要素にアクセスする際は-1する)
+for(int i = 1; i <= 10; i++) {
     // 次は宛先単位の情報を設定していく。送信先個別に設定
     Personalization personalization = new Personalization();
 
     // 送信先個別に設定するemailオブジェクト作成
     Email email = new Email();
 
-    // eメールオブジェクトにアドレスを設定
+    // eメールオブジェクトに宛先アドレスを設定
     email.setEmail("kankeTO" + i + "@soft.com");
 
     // 宛先単位のオブジェクトの宛先に設定
@@ -49,18 +52,18 @@ for(int i = 0; i < 10; i++) {
     String uniqueId2 = test + "_" + i;
     personalization.addCustomArg("uniqueId2 ", uniqueId2);
 
-    // 宛先単位で本文に今ループしているインデックス番号入れたりしたい場合ループ前に本文設定した際に-index-という文字を記載したが
+    // 宛先単位で本文に個別に値を設定したい場合(今回は今ループしているインデックス番号入れる)ループ前に本文設定した際に-index-という文字を記載したが
     // そこを置換して、宛先単位で可変にする。addSubstitutionで置換対象の設定を追加していく、
     // この設定がないと置換されないので当然-index-がそのまま出力される。
     personalization.addSubstitution("-index-", i);
     
-    // 宛先単位の情報を追加していく
+    // 宛先単位の情報をmailオブジェクトに追加していく
     mail.addPersonalization(personalization);
 
-    // でsendgridでは、最大で1000件単位で一度送信しなくてはならない制限があるため条件いれてその場合は送信する
-    // 今回は10件ループにしているので、5件単位で、一度送信するようにする
-    // iは0からなので4なら5件なので割って余りがなければ送信タイミング、または最後の宛先なら送信タイミング
-    if ( (i % 4 == 0) || 
+    // sendgridでは、最大で1000件単位で一度送信しなくてはならない制限があるため条件いれてその場合は送信する
+    // 今回は10件ループにしているので、5件単位で、一度送信するようにしてみる
+    // iは1からなので5なら5件なので割って余りがなければ送信タイミング、または最後の宛先なら送信タイミング
+    if ( (i % 5 == 0) || 
                 (mailUserIndex == mailUserListSize)) {
         // 送信用のインスタンス生成(引数にはappkeyを設定。sendgridを無料登録してダッシュボードにappkey作成があるので作ってできた値を指定)
         SendGrid sg = new SendGrid("appId");
@@ -75,6 +78,7 @@ for(int i = 0; i < 10; i++) {
         // 送信要求済みの情報を削除
         mail.getPersonalization().clear();
     }
+}
 }
 ```
 これで送信完了。
