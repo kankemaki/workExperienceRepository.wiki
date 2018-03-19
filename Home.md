@@ -32,3 +32,6 @@
 3. [[Javaメモ　ExecutorServiceのスケジュール実行]] 
 4. [[Javaメモ　ExecutorServiceの色々実験]] 
 5. [[Javaメモ　プロパティファイル読み込み]] 
+
+## sendGrid(web API JAVA編)
+1. [[Javaメモ　ExecutorServiceのリターンなし(Runnable)]] 
