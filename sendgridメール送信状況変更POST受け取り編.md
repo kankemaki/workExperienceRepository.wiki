@@ -94,4 +94,4 @@ public class CrisisDistributionMailUpdateLogic {
 }
 ```
 
-特に大したことはない。
+ざっくり
