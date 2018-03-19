@@ -34,4 +34,4 @@
 5. [[Javaメモ　プロパティファイル読み込み]] 
 
 ## sendGrid(web API JAVA編)
-1. [[Javaメモ　ExecutorServiceのリターンなし(Runnable)]] 
+1. [[sendgrid導入]] 
