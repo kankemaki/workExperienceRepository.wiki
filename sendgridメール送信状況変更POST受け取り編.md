@@ -38,6 +38,7 @@ public class SendgridUpdateInfoForm {
     private String uniqueId;
     
     /**
+     * こちら側で設定した1通単位のユニークキー2
      */
     private String uniqueId2;
 
@@ -60,3 +61,37 @@ public class SendgridUpdateInfoForm {
     private String response;
 }
 ```
+上記を、POSTされたJSONとのマッピングに使用するオブジェクトとする。
+
+```
+    /**
+     * メール配信状況を更新する
+     * 
+     * @param form sendgridからの更新情報格納用フォーム(マッピングはJSONのアノテーションでしているものとする。)
+     * @throws Exception システム例外
+     */
+public class CrisisDistributionMailUpdateLogic {
+    /**
+     * メール配信状況を更新する
+     * 
+     * @param form sendgridからの更新情報格納用フォーム
+     * @throws Exception システム例外
+     */
+    public void mailDeliveryUpdate(List<SendgridUpdateInfoForm> form) throws Exception {
+
+        // POSTされてきた情報分繰り返す
+        for (SendgridUpdateInfoForm sendgridInfo :form) {
+            
+            // 送信編で設定した、ユニークIDを取得
+            String uniqueId = sendgridInfo.getUniqueId();
+            // 送信編で設定した、ユニークID2を取得
+            String uniqueId2 = sendgridInfo.getUniqueId2();
+
+            // あとはほかに取得したい情報があれば取得すればよいだけ。
+        }
+        logger.debug("メール配信状況を更新:終了");
+    }
+}
+```
+
+特に大したことはない。
