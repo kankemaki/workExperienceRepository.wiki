@@ -1,4 +1,4 @@
-javaでsendgridのwebAPIを使用する際のメモ。
+javaでsendgridのwebAPIを使用する際のメモ。  
 jarをダウンロードして取得したりなんなり、いろいろ方法があるが、今回はgradleを使用した場合の手順について記載する。
 
 下記ファイルに読み込み追加
