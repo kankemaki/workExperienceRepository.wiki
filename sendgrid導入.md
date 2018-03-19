@@ -20,4 +20,4 @@ dependencies {
     compile group: 'com.sendgrid', name: 'sendgrid-java', version: '4.1.2'
 }
 ```
-新規でgradle使うようにするなら他の記載も必要だが、すでに使っていて、これで追加して使えるようにしたい場合は上記でOK
+これで追加完了
