@@ -36,5 +36,5 @@
 ## sendGrid(web API JAVA編)
 1. [[sendgrid導入]] 
 2. [[sendgridメール送信編]] 
-3. [[sendgridメール送信編]] 
+3. [[sendgridメール送信状況変更POST受け取り編]] 
 
