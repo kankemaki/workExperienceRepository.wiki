@@ -1,6 +1,7 @@
 前回送信[[sendgridメール送信編]]を作成したが(正確にはsendGridへの送信要求)  
 sendGridでは、要求を受け、そのあとに送信実施成功や、失敗等を、POSTしてくれる機能がある。  
-それもダッシュボートでPOST先を設定するだけである。その方法は別のページで説明する。  
+それもダッシュボートでPOST先を設定するだけである。その方法はsendGridの下記ページにある。  
+[Event Webhook](https://sendgrid.kke.co.jp/docs/Tutorials/C_Manage_Events/using_event_webhook.html)  
 今回は、POSTされてきた場合のクラス作成を記載する。  
 (前提として、POSTされる情報をこちら側で指定できる。今回はdelivered、dropped、bounceのみPOSTされる設定とする)  
 
